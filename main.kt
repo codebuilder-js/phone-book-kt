@@ -25,8 +25,8 @@ fun main() {
             "2" -> {
                 print("\n--- Contacts ---")
                 
-                if(phoneBook.isEmpty()) println("Contacts not found!")
-                else phoneBook.forEach { (name, phone) -> println("$name -> $phone") }
+                if(phoneBook.isEmpty()) println("\nContacts not found!")
+                else phoneBook.forEach { (name, phone) -> println("\n$name -> $phone") }
             }
             "3" -> {
                 print("Enter a name to delete: ")
